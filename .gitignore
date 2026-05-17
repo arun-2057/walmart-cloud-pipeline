@@ -1,0 +1,85 @@
+# ==============================================================================
+# Security & Environment Secrets (CRITICAL)
+# ==============================================================================
+# Never commit your local cloud keys or environment variables
+.env
+.env.local
+.env.*.local
+
+# ==============================================================================
+# Python Environment & Dependencies
+# ==============================================================================
+# Virtual environment folders
+venv/
+.venv/
+env/
+/env/
+/venv/
+.env
+# Python bytecode caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/
+python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ==============================================================================
+# Jupyter Notebooks & Data Infrastructure
+# ==============================================================================
+# Notebook checkpoints
+.ipynb_checkpoints
+
+# Local raw/processed data storage (Prevents uploading 421k rows to GitHub)
+data/
+*.csv
+*.csv.zip
+*.pkl
+*.joblib
+
+# ==============================================================================
+# Local Apache Airflow (If running locally)
+# ==============================================================================
+# Airflow home directory files generated during execution
+airflow/airflow.db
+airflow/airflow-webserver.pid
+airflow/logs/
+airflow/config/
+
+# ==============================================================================
+# Operating System & IDEs
+# ==============================================================================
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# JetBrains IDEs (PyCharm)
+.idea/
+
+# VS Code configurations
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/code-workspace
